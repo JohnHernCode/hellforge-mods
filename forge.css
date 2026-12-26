@@ -44,3 +44,9 @@ figure img{border:1px solid var(--line);cursor:zoom-in}
 figcaption{padding:9px;background:#191f24}
 @media(max-width:990px){.grid{grid-template-columns:repeat(2,1fr)}section{display:block}figure{margin-top:28px}}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.brand{font-size:18px}.coffee{font-size:12px;padding:6px}header{background-position:65% center}header small{font-size:11px}header h1{text-shadow:0 2px 10px #000}}
+/* Impact already carries a heavy stroke. Keep the horizon in the banner crop. */
+.brand,h1,h2,.btn{font-weight:400;letter-spacing:.015em}
+header{background-position:center top}
+@media(max-width:650px){header{background-position:63% top}header h1{font-size:clamp(34px,12vw,62px)}}
+@font-face{font-family:Forge;src:local('Impact');font-weight:700}.brand,h1,h2,.btn{font-family:Forge,'Arial Narrow',sans-serif;font-weight:700}
+
