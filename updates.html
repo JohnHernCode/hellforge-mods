@@ -1,0 +1,52 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Mod updates | HellForge Mods</title><link rel=stylesheet href="forge.css?v=5">
+ <nav><a href="index.html" class=brand><i>///</i> HELLFORGE <b>MODS</b></a><button class=coffee aria-haspopup="dialog" aria-controls="support" onclick="document.getElementById('support').showModal()"><span>Like my mods?</span> <strong>☕ Buy me a coffee</strong></button></nav>
+ <dialog id="support" aria-labelledby="support-title" onclick="if(event.target===this)this.close()"><div>
+ <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+ <small>Optional support</small><h2 id="support-title">Buy me a coffee</h2>
+ <p>All my mods are free. If you’ve enjoyed them, thanks for keeping me caffeinated!</p>
+ <a href="https://linkremesa.lafise.com/l/CB2PaHCq" target="_blank" rel="noopener noreferrer"><b>USA only · LAFISE Link Remesa ↗</b><span>Choose your amount with a US debit or credit card.</span></a>
+ <a href="worldwide.html" target="_blank" onclick="this.closest('dialog').close()" rel="noopener noreferrer"><b>Worldwide · Poket ↗</b><span>Convert US dollars to córdobas and see how to pay by card in the Spanish checkout.</span></a>
+ </div></dialog>
+ 
+<meta name="referrer" content="no-referrer">
+<style>
+#alerts{max-width:760px;margin:0 auto}#alerts h1{font-size:clamp(36px,6vw,72px);margin:26px 0 12px}
+#alerts form{border-top:3px solid var(--gold);padding:clamp(15px,4vw,32px);background:#171d22;margin:24px 0}
+#alerts label{display:flex;gap:10px;align-items:center;cursor:pointer}
+#alerts input[type=email]{display:block;width:100%;margin:8px 0 22px;padding:15px;font:inherit;background:#0c1013;border:1px solid #677480;color:white}
+#alerts input[type=checkbox]{accent-color:var(--gold);width:19px;height:19px;flex:none}
+#alerts fieldset{border:0;padding:0;margin:0;min-width:0}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px;margin:12px 0 18px}
+#choices label,#everything{background:#0f1418;padding:10px;border:1px solid var(--line)}
+#alerts label:has(:checked){color:var(--gold);border-color:var(--gold)}
+#alerts button{cursor:pointer;border:0;font-size:17px}#alerts button:disabled{opacity:.6}
+#alerts output{display:block;color:var(--gold);margin-top:14px}#alerts p{color:#c5cdd2}
+</style>
+<main id="alerts"><a href="index.html#mods">← Mod library</a>
+<h1>Mod <b>updates</b></h1>
+<p id="intro">Get an email when a new version drops, with release notes and a direct ZIP link. Choose all mods or pick your favorites.</p>
+<form id="signup">
+<label for="address"><strong>Email address</strong></label>
+<input type="email" id="address" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+<input hidden id="website" tabindex="-1" autocomplete="off">
+<fieldset><legend>Follow releases for</legend>
+<label id="everything"><input type="checkbox" id="all">All mods, including future additions</label>
+<div id="choices"><label><input type="checkbox" value="editor">F8 Tuning Expansion</label>
+<label><input type="checkbox" value="fighter">Automaton Fighter</label>
+<label><input type="checkbox" value="hound">Cyborg Hound</label>
+<label><input type="checkbox" value="helmet">Helmet Trauma</label>
+<label><input type="checkbox" value="boundary">No Traitor Bombardment</label>
+<label><input type="checkbox" value="breaches">Terminid Breaches Off</label>
+<label><input type="checkbox" value="armor">Clean Armor</label>
+<label><input type="checkbox" value="social">Community Social</label>
+<label><input type="checkbox" value="content">Cut Content Adder</label></div></fieldset>
+<button class="btn">Email me a confirmation</button>
+<output aria-live="polite"></output>
+</form>
+<form hidden id="manage"><button class="btn"></button><output aria-live="polite"></output></form>
+<p>To change your picks, submit the form again with the same address and confirm the new list. Each update includes an unsubscribe link.</p>
+<p>WriteCode stores your email and selections for release alerts and sends them through Gmail. Your address stays off GitHub. Unsubscribing clears your address and preferences from the list.</p>
+<noscript>Enable JavaScript to manage alerts.</noscript></main>
+<script src="updates.js"></script>
+<footer><a href="https://github.com/JohnHernCode/hellforge-mods/issues">Report a bug ↗</a><a href="SHA256SUMS.txt">SHA-256 checksums</a><a href="https://github.com/JohnHernCode/hellforge-mods">GitHub ↗</a><span>Unofficial · JohnHernCode</span></footer></html>
+

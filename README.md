@@ -1,40 +1,42 @@
 # HellForge Mods
 
+[Subscribe to individual mods or all releases](https://mods.writecode.ninja/updates.html)
+
 Unofficial releases for HellForge 0.5.0 / SDK 20. Choose individual ZIPs below. Close the game and back up your mods before updating. Keep your profile and settings.
 
-## [F8 Tuning Expansion](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/f8-tuning-expansion-sdk20-latest.zip) · 0.24.2-sdk20-hf050
+## [F8 Tuning Expansion](https://github.com/JohnHernCode/hellforge-mods/releases/download/editor-v0.24.2-sdk20-hf050/f8-tuning-expansion-sdk20-latest.zip) · 0.24.2-sdk20-hf050
 
 Tune weapons, armor and stratagems. Includes Allied Reinforcements and Cut Content Adder. Keep the cut-content folder inside editor-expansion.
 
-## [Automaton Fighter](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/automaton-fighter-0.2.0-sdk20.zip) · 0.2.0
+## [Automaton Fighter](https://github.com/JohnHernCode/hellforge-mods/releases/download/fighter-v0.2.0/automaton-fighter-0.2.0-sdk20.zip) · 0.2.0
 
 Watch the sky on solo bot missions. Fighters strafe from difficulty 6 and can hunt in pairs from 7.
 
-## [Cyborg Hound](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/cyborg-hound-backport-0.3.0-sdk20-hf050.zip) · 0.3.0
+## [Cyborg Hound](https://github.com/JohnHernCode/hellforge-mods/releases/download/hound-v0.3.0/cyborg-hound-backport-0.3.0-sdk20-hf050.zip) · 0.3.0
 
 Fast melee packs join solo Automaton patrols from difficulty 5. Adjust pack size and spawn weight.
 
-## [Helmet Trauma](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/helmet-trauma-0.1.1-sdk20-hf050.zip) · 0.1.1
+## [Helmet Trauma](https://github.com/JohnHernCode/hellforge-mods/releases/download/helmet-v0.1.1/helmet-trauma-0.1.1-sdk20-hf050.zip) · 0.1.1
 
 Helmets absorb head hits until they break. Stim to treat head injuries and resupply to repair your helmet.
 
-## [No Traitor Bombardment](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/no-traitor-bombardment-0.1.0-sdk20-hf050.zip) · 0.1.0-sdk20-hf050
+## [No Traitor Bombardment](https://github.com/JohnHernCode/hellforge-mods/releases/download/boundary-v0.1.0-sdk20-hf050/no-traitor-bombardment-0.1.0-sdk20-hf050.zip) · 0.1.0-sdk20-hf050
 
 Explore beyond mission boundaries without the traitor countdown or punishment barrage. Regular orbitals still work.
 
-## [Terminid Breaches Off](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/breaches-off-sdk20-latest.zip) · 0.3.0-hf050-sdk20
+## [Terminid Breaches Off](https://github.com/JohnHernCode/hellforge-mods/releases/download/breaches-v0.3.0-hf050-sdk20/breaches-off-sdk20-latest.zip) · 0.3.0-hf050-sdk20
 
 Stop new bug breaches while keeping patrols, guards and nest holes.
 
-## [Clean Armor](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/clean-armor-latest.zip) · 0.1.0
+## [Clean Armor](https://github.com/JohnHernCode/hellforge-mods/releases/download/armor-v0.1.0/clean-armor-latest.zip) · 0.1.0
 
 Keep vanilla armor clean through dirt, weather and bug splatter.
 
-## [Community Social](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/community-social-sdk20-latest.zip) · 0.3.2-hf050-sdk20
+## [Community Social](https://github.com/JohnHernCode/hellforge-mods/releases/download/social-v0.3.2-hf050-sdk20/community-social-sdk20-latest.zip) · 0.3.2-hf050-sdk20
 
 Find public HellForge Steam lobbies and join from Social. Sign in to Steam before launching.
 
-## [Cut Content Adder](https://github.com/JohnHernCode/hellforge-mods/releases/download/catalog-1/cut-content-adder-sdk20-latest.zip) · 1.8.0-hf050-sdk20.1
+## [Cut Content Adder](https://github.com/JohnHernCode/hellforge-mods/releases/download/content-v1.8.0-hf050-sdk20.1/cut-content-adder-sdk20-latest.zip) · 1.8.0-hf050-sdk20.1
 
 Adapted from Triways’ v1.8. Adds hidden gear and Shear customization. Skip this standalone package if you use F8.
 
