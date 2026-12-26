@@ -1,0 +1,37 @@
+name: Split original mod catalog
+on:
+  push:
+    paths: ['.github/workflows/split-catalog.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify original downloads and publish missing releases
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release download catalog-1 -p '*.zip'
+          sha256sum -c SHA256SUMS.txt
+          publish() {
+            if ! gh release view "$1" >/dev/null 2>&1; then
+              gh release create "$1" "$2" --latest=false --title "$3" --notes "Original catalog release, unchanged. Installation and details at https://mods.writecode.ninja/$4.html"
+            fi
+          }
+          publish 'editor-v0.24.2-sdk20-hf050' 'f8-tuning-expansion-sdk20-latest.zip' 'F8 Tuning Expansion 0.24.2-sdk20-hf050' 'editor'
+          publish 'fighter-v0.2.0' 'automaton-fighter-0.2.0-sdk20.zip' 'Automaton Fighter 0.2.0' 'fighter'
+          publish 'hound-v0.3.0' 'cyborg-hound-backport-0.3.0-sdk20-hf050.zip' 'Cyborg Hound 0.3.0' 'hound'
+          publish 'helmet-v0.1.1' 'helmet-trauma-0.1.1-sdk20-hf050.zip' 'Helmet Trauma 0.1.1' 'helmet'
+          publish 'boundary-v0.1.0-sdk20-hf050' 'no-traitor-bombardment-0.1.0-sdk20-hf050.zip' 'No Traitor Bombardment 0.1.0-sdk20-hf050' 'boundary'
+          publish 'breaches-v0.3.0-hf050-sdk20' 'breaches-off-sdk20-latest.zip' 'Terminid Breaches Off 0.3.0-hf050-sdk20' 'breaches'
+          publish 'armor-v0.1.0' 'clean-armor-latest.zip' 'Clean Armor 0.1.0' 'armor'
+          publish 'social-v0.3.2-hf050-sdk20' 'community-social-sdk20-latest.zip' 'Community Social 0.3.2-hf050-sdk20' 'social'
+          publish 'content-v1.8.0-hf050-sdk20.1' 'cut-content-adder-sdk20-latest.zip' 'Cut Content Adder 1.8.0-hf050-sdk20.1' 'content'
