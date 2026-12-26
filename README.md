@@ -4,7 +4,7 @@
 
 Unofficial releases for HellForge 0.5.0 / SDK 20. Choose individual ZIPs below. Close the game and back up your mods before updating. Keep your profile and settings.
 
-## [F8 Tuning Expansion](https://github.com/JohnHernCode/hellforge-mods/releases/download/editor-v0.24.2-sdk20-hf050/f8-tuning-expansion-sdk20-latest.zip) · 0.24.2-sdk20-hf050
+## [F8 Extender](https://github.com/JohnHernCode/hellforge-mods/releases/download/editor-v0.24.2-sdk20-hf050/f8-tuning-expansion-sdk20-latest.zip) · 0.24.2-sdk20-hf050
 
 Tune weapons, armor and stratagems. Includes Allied Reinforcements and Cut Content Adder. Keep the cut-content folder inside editor-expansion.
 

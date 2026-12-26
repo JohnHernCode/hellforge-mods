@@ -10,7 +10,7 @@ Each public mod gets its own GitHub release. Keep the old catalog and previous r
 
 | Mod | Tag | Page |
 | --- | --- | --- |
-| F8 Tuning Expansion | `editor-vVERSION` | https://mods.writecode.ninja/editor.html |
+| F8 Extender | `editor-vVERSION` | https://mods.writecode.ninja/editor.html |
 | Automaton Fighter | `fighter-vVERSION` | https://mods.writecode.ninja/fighter.html |
 | Cyborg Hound | `hound-vVERSION` | https://mods.writecode.ninja/hound.html |
 | Helmet Trauma | `helmet-vVERSION` | https://mods.writecode.ninja/helmet.html |
