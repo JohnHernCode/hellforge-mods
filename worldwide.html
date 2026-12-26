@@ -1,0 +1,52 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Worldwide support | HellForge Mods</title><link rel=stylesheet href="forge.css?v=5">
+ <nav><a href="index.html" class=brand><i>///</i> HELLFORGE <b>MODS</b></a><button class=coffee aria-haspopup="dialog" aria-controls="support" onclick="document.getElementById('support').showModal()"><span>Like my mods?</span> <strong>☕ Buy me a coffee</strong></button></nav>
+ <dialog id="support" aria-labelledby="support-title" onclick="if(event.target===this)this.close()"><div>
+ <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+ <small>Optional support</small><h2 id="support-title">Buy me a coffee</h2>
+ <p>All my mods are free. If you’ve enjoyed them, thanks for keeping me caffeinated!</p>
+ <a href="https://linkremesa.lafise.com/l/CB2PaHCq" target="_blank" rel="noopener noreferrer"><b>USA only · LAFISE Link Remesa ↗</b><span>Choose your amount with a US debit or credit card.</span></a>
+ <a href="#guide" target="_self" onclick="this.closest('dialog').close()" rel="noopener noreferrer"><b>Worldwide · Poket ↗</b><span>Convert US dollars to córdobas and see how to pay by card in the Spanish checkout.</span></a>
+ </div></dialog>
+ <main><a href="index.html">← Mod library</a>
+<section id="guide"><div>
+<small>Worldwide support / Poket by LAFISE</small>
+<h1 style="font-size:clamp(32px,3.2vw,48px)">Thanks for wanting to buy me a coffee!</h1>
+<p>Here in Nicaragua, we use córdobas (C$). If you’d like to buy me a <strong>US$5 coffee</strong>, enter <strong>183.12</strong> in Poket. You can choose any amount below.</p>
+<div class="convert">
+<h2>Currency converter</h2>
+<p>Change either amount. Poket takes <strong>Nicaraguan córdobas (C$)</strong>.</p>
+<div class="amounts">
+<label>US dollars (USD)<input id="usd" inputmode="decimal" value="5.00" autocomplete="off"></label>
+<label>Córdobas (NIO)<input id="nio" inputmode="decimal" value="183.12" autocomplete="off"></label>
+</div>
+<div class="quick"><button>US$3</button><button>US$5</button><button>US$10</button><button>US$20</button></div>
+<p id="result" role="status">Enter 183.12 in Poket for about US$5.00.</p>
+<div class="tag">US$1 ≈ C$36.6243 · <a href="https://bcn.gob.ni/node/10376" target="_blank" rel="noopener noreferrer">2026 BCN reference rate ↗</a><br>Your bank’s exchange rate and fees may vary.</div>
+</div>
+<p>Poket is the card payment service I use through LAFISE. You’ll see <strong>Servicios JOHN</strong> at checkout. Enter the amount in córdobas yourself and check the total before paying.</p>
+<a class="btn" href="https://pagoconpoket.com/merchant/7cab00cc-113b-4dfa-b26b-d22cb666cc4e/link/9f96f26c-3f09-4e94-aeae-c55c39d5a34e" target="_blank" rel="noopener noreferrer">Buy me a coffee on Poket ↗</a>
+</div><div>
+<h2>Spanish checkout guide</h2>
+<ol><li>Check that the recipient is <strong>Servicios JOHN</strong>.</li>
+<li>In <strong>Cantidad a pagar</strong> (amount to pay), enter the Córdoba amount without the currency symbol.</li>
+<li>In <strong>Agrega un concepto</strong> (payment note), type something like “For the mods”.</li>
+<li>Select <strong>Ir a pagar</strong> (go to payment). Check the total in NIO, then continue to enter your billing and card details on Poket.</li></ol>
+<figure><a href="poket.png" target="_blank" rel="noopener noreferrer"><img src="poket.png" alt="Poket payment form for Servicios JOHN with the amount and note fields"></a><figcaption>Example only · Open the screenshot full size ↗</figcaption></figure>
+</div></section></main>
+<script>
+const usd=document.getElementById('usd'), nio=document.getElementById('nio'), result=document.getElementById('result');
+function convert(source){
+ const other=source===usd?nio:usd;
+ const text=source.value.trim().replace(',','.');
+ const amount=Number(text);
+ if(!/^(?:\d+\.?\d{0,2}|\.\d{1,2})$/.test(text)||amount<=0||!Number.isSafeInteger(Math.round(amount*3662.43))){
+  other.value=''; result.textContent='Enter a positive amount with up to two decimal places.';return;
+ }
+ other.value=(source===usd?amount*36.6243:amount/36.6243).toFixed(2);
+ result.textContent='Enter '+Number(nio.value.replace(',','.')).toFixed(2)+' in Poket for about US$'+Number(usd.value.replace(',','.')).toFixed(2)+'.';
+}
+for(const field of [usd,nio])field.oninput=()=>convert(field);
+for(const button of document.querySelectorAll('.quick button'))button.onclick=()=>{usd.value=button.textContent.slice(3);convert(usd)};
+</script>
+
+ <footer><a href="https://github.com/JohnHernCode/hellforge-mods/issues">Report a bug ↗</a><a href="SHA256SUMS.txt">SHA-256 checksums</a><a href="https://github.com/JohnHernCode/hellforge-mods">GitHub ↗</a><span>Unofficial · JohnHernCode</span></footer></html>
