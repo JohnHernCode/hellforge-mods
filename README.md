@@ -12,9 +12,9 @@ Tune weapons, armor and stratagems. Includes Allied Reinforcements and Cut Conte
 
 Watch the sky on solo bot missions. Fighters strafe from difficulty 6 and can hunt in pairs from 7.
 
-## [Cyborg Hound](https://github.com/JohnHernCode/hellforge-mods/releases/download/hound-v0.3.0/cyborg-hound-backport-0.3.0-sdk20-hf050.zip) · 0.3.0
+## [Cyborg Hound](https://github.com/JohnHernCode/hellforge-mods/releases/download/hound-v0.4.0/cyborg-hound-backport-0.4.0-sdk20-hf050.zip) · 0.4.0
 
-Fast melee packs join solo Automaton patrols from difficulty 5. Adjust pack size and spawn weight.
+Hounds flank, circle and bite in solo Automaton missions from difficulty 5. Requires current Steam game files for audio.
 
 ## [Helmet Trauma](https://github.com/JohnHernCode/hellforge-mods/releases/download/helmet-v0.1.1/helmet-trauma-0.1.1-sdk20-hf050.zip) · 0.1.1
 
