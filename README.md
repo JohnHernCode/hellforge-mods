@@ -14,7 +14,9 @@ Watch the sky on solo bot missions. Fighters strafe from difficulty 6 and can hu
 
 ## [Cyborg Hound](https://github.com/JohnHernCode/hellforge-mods/releases/download/hound-v0.4.0/cyborg-hound-backport-0.4.0-sdk20-hf050.zip) · 0.4.0
 
-Hounds flank, circle and bite in solo Automaton missions from difficulty 5. Requires current Steam game files for audio.
+Hounds flank, circle and bite in solo Automaton missions from difficulty 5.
+
+**Why do I need the Steam game?** The Hound sounds belong to the game, and I don’t have permission to redistribute them. HellForge reads them directly from your up-to-date Steam installation of HELLDIVERS 2.
 
 ## [Helmet Trauma](https://github.com/JohnHernCode/hellforge-mods/releases/download/helmet-v0.1.1/helmet-trauma-0.1.1-sdk20-hf050.zip) · 0.1.1
 
