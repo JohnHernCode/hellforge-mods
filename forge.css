@@ -79,3 +79,6 @@ button{font:inherit;cursor:pointer;background:transparent}
 .quick button:hover{color:#111;background:var(--gold)}
 @media(max-width:990px){#guide>div+div{margin-top:32px}}
 @media(max-width:420px){.amounts{grid-template-columns:1fr}}
+
+.brand{display:inline-flex;align-items:center;gap:.22em;white-space:nowrap}
+.brand img{width:1.9em;height:1.9em;margin-right:.2em}
