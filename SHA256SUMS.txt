@@ -1,4 +1,4 @@
-177852a3b336a2bbe604f60e0effc34f97f55acc9cdf5b4dcb28bf045afe1f2e  f8-extender-0.25.0-sdk20-hf050.zip
+a00c4eb8b3d23f66164f385d9be71f66c098d0a0bd90c62fd958afda720ecb9e  f8-extender-0.25.0-sdk20-hf050.zip
 93064dcfdff7a1fdbaa1600142474108c6838adb40a6f08666d04f976e5556b1  automaton-fighter-0.2.0-sdk20.zip
 e2ab819a32041265bb13f74785a3e5109fbc7f16bdc55ec0524259a4d3357bf5  cyborg-hound-backport-0.3.0-sdk20-hf050.zip
 f932f6d1c11e0e0da289d92f228f83dce8fdf723f010c617a75952aa6638bd6e  helmet-trauma-0.1.1-sdk20-hf050.zip
