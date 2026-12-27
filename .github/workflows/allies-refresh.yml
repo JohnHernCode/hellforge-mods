@@ -1,0 +1,38 @@
+name: Refresh verified F8 bundle
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/allies-refresh.yml']
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and update existing release
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=editor-v0.25.0-sdk20-hf050
+          file=f8-extender-0.25.0-sdk20-hf050.zip
+          for part in 98d1968439fe51802bc16f28ef5c00559aca0087 d18161c138ca1d2c750a31970a53393f12cee640 a415052f8dde18471ba99205a1c1803ffeb71861 681749af294580ebb36ea696eb6c9e45d85c5c4f 2d3e3cb895918ee3c4fec36636c034c939f0d486 5f52ec511b3ea0ac404644dfb8f0fd488d43384d 712e005e6e95d86142f0ff547e25fe311d89fbba 56130b0dd4d5c84a264acfa505a548836c89147a 997b9f7be39fffbefd2f5e8f1a2027755c54d7ee 3e1cf5cee2fb5d7f24d5eee47f07a6dee42a0b68; do
+            gh api "repos/$GH_REPO/git/blobs/$part" --jq .content | base64 -d >> candidate.zip
+          done
+          echo "1c72c899f640eaa94dbc89fb43f24d871382fa05eb66730d5393b9c222e3a5fd  candidate.zip" | sha256sum -c
+          unzip -tq candidate.zip
+          api="repos/$GH_REPO/releases"
+          test "$(gh api "$api/assets/949583057" --jq .name)" = "$file"
+          gh release upload "$tag" candidate.zip
+          id=$(gh api "$api/498998530/assets" --jq '.[]|select(.name=="candidate.zip")|.id')
+          test -n "$id"
+          gh api -X PATCH "$api/assets/949583057" -f name=prior.zip >/dev/null
+          gh api -X PATCH "$api/assets/$id" -f name="$file" >/dev/null || { gh api -X PATCH "$api/assets/949583057" -f name="$file"; exit 1; }
+          gh api -X DELETE "$api/assets/949583057"
+          cat > notes <<'EOF'
+          Header fix: Playstyles and Loadouts now stack clear of the pending count. Allied settings point to the solo toggle.
+          EOF
+          gh api "$api/498998530" --jq .body | sed 's/Allied Reinforcements is unchanged./Update Allied Reinforcements too./' >> notes
+          gh release edit "$tag" --notes-file notes
