@@ -1,0 +1,29 @@
+name: Refresh mod changelogs
+on:
+  release:
+    types: [published, edited, released]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * *'
+permissions:
+  contents: write
+concurrency: mod-changelogs
+jobs:
+  changelogs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate release histories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/changelogs.py
+      - name: Commit changed histories only
+        run: |
+          git add changelogs/*.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh individual mod changelogs'
+          git push origin HEAD:main

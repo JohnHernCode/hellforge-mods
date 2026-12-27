@@ -42,3 +42,7 @@ Get email updates — <https://mods.writecode.ninja/updates.html?mod=SLUG>
 ```
 
 Replace SLUG with the page name from the table and omit empty sections.
+
+## Changelogs
+
+The mod pages describe gameplay. Put version-specific information in GitHub release notes. The Refresh mod changelogs workflow builds changelogs/*.md when a release is published or edited. A daily refresh catches edits made through automation. To refresh immediately, run that workflow manually or run python .github/scripts/changelogs.py from the repo root and commit the Markdown files. Keep installation steps and compatibility notes current on the main mod pages.
