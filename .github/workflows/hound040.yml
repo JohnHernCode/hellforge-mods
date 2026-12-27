@@ -1,0 +1,27 @@
+name: Publish verified Hound 0.4.0
+on:
+  push:
+    branches: [release/hound-040]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reuse unchanged patch entries and verify the complete archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          old=cyborg-hound-backport-0.3.0-sdk20-hf050.zip
+          new=cyborg-hound-backport-0.4.0-sdk20-hf050.zip
+          gh release download hound-v0.3.0 -p "$old"
+          echo "e2ab819a32041265bb13f74785a3e5109fbc7f16bdc55ec0524259a4d3357bf5  $old" | sha256sum -c -
+          head -c 16204510 "$old" > "$new"
+          cat update.bin >> "$new"
+          echo "ab81eccf7374b82f4caef46f48edde16974b77aae0a18fde7ac54f6d11c23617  $new" | sha256sum -c -
+          unzip -tq "$new"
+          gh release create hound-v0.4.0 "$new" --target "$GITHUB_SHA" --title "Cyborg Hound Backport 0.4.0" --notes-file notes.md --latest=false
