@@ -4,9 +4,9 @@
 
 Unofficial releases for HellForge 0.5.0 / SDK 20. Choose individual ZIPs below. Close the game and back up your mods before updating. Keep your profile and settings.
 
-## [F8 Extender](https://github.com/JohnHernCode/hellforge-mods/releases/download/editor-v0.25.0-sdk20-hf050/f8-extender-0.25.0-sdk20-hf050.zip) · 0.25.0-sdk20-hf050
+## [F8 Extender](https://github.com/JohnHernCode/hellforge-mods/releases/download/editor-v0.26.0-sdk20-hf050/f8-extender-0.26.0-sdk20-hf050.zip) · 0.26.0-sdk20-hf050
 
-Tune weapons, armor and stratagems. Includes Allied Reinforcements and Cut Content Adder. Keep the cut-content folder inside editor-expansion.
+Tune weapons, armor and stratagems. Add a rechargeable Personal Shield to any armor in solo missions. Includes Allied Reinforcements and Cut Content Adder. Keep the cut-content folder inside editor-expansion.
 
 ## [Automaton Fighter](https://github.com/JohnHernCode/hellforge-mods/releases/download/fighter-v0.2.0/automaton-fighter-0.2.0-sdk20.zip) · 0.2.0
 
