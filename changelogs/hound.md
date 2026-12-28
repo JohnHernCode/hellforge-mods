@@ -4,6 +4,8 @@
 
 ## [0.4.0](https://github.com/JohnHernCode/hellforge-mods/releases/tag/hound-v0.4.0) · 2026-12-27
 
+## Cyborg Hound Backport 0.4.0
+
 - Hounds circle, cut off escape routes, take turns attacking and break away after a bite.
 - Added spatial alert calls, pursuit sounds and occasional howls. Hounds cannot call in bot drops.
 - Difficulty 10 keeps the tested 30× relative patrol weight with four Hounds per selected pack. Difficulties 1–4 stay clear.
