@@ -1,0 +1,9 @@
+.ext-card{flex:1}
+.ext-title{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;padding:0;margin:6px 0}
+.ext-title h2{margin:4px 0}
+.ext-title .guide-link,.actions .guide-link.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:#101518;background:var(--gold);clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);font:750 14px/1.25 system-ui;letter-spacing:0;text-transform:none;padding:9px 14px}
+.guide-link:before{content:"";width:16px;height:16px;flex:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23101518' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M12 6 Q7 3 2 5 V19 Q7 17 12 20 Q17 17 22 19 V5 Q17 3 12 6 V20'/%3E%3C/svg%3E")}
+.actions .guide-link.btn{padding:15px 18px;font-size:16px}
+.ext-title .guide-link:is(:hover,:focus-visible),.actions .guide-link.btn:is(:hover,:focus-visible){background:#fff;color:#111}
+.actions:has(.guide-link){gap:6px 14px}
+@media(max-width:540px){.actions:has(.guide-link) .btn{width:100%;text-align:center;margin:2px 0}}

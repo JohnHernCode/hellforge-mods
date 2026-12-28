@@ -4,15 +4,21 @@
 #guide header p{max-width:540px;margin:0;color:#e5ebef}
 #guide small{letter-spacing:1.5px;text-transform:uppercase;font-size:12px}
 #guide kbd{color:var(--gold);font-weight:bold}
-#guide .tools{background:#0c1013;padding:10px 0;position:sticky;top:0;z-index:1}
-#guide .searchbar,#guide .filters,#suggest{display:flex;gap:8px;flex-wrap:wrap}
-#guide input,#guide select,#guide button{border:1px solid #48545f;background:#151d23;padding:10px 14px;font:inherit;color:white;border-radius:3px;max-width:100%}
-#guide input{min-width:0;flex:1;font-size:18px;border-color:#b39e41}
-#guide .filters{margin-top:10px}
-#guide select{margin-left:auto}
-#guide button[aria-pressed=true],#guide button:hover{background:var(--gold);color:#111;border-color:var(--gold)}
-#suggest{align-items:center;color:#abb8c0;margin:6px 0}
-#suggest button{font-size:14px;padding:4px 9px}
+
+#guide .guide-controls{position:sticky;top:0;background:#0c1013;padding:10px 0;z-index:2;border-bottom:1px solid var(--line)}
+#guide .searchbar,#guide .guide-tabs,#suggest{display:flex;align-items:center;gap:8px}
+#guide input,#guide button,#guide select{font:inherit;color:inherit;border:1px solid #46525a;background:#151e24;border-radius:4px;padding:0 12px;height:36px;font-size:14px}
+#guide input{flex:1;min-width:0;font-size:16px;height:42px;padding-left:40px;background:#151e24 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffda38' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15L22 22'/%3E%3C/svg%3E") no-repeat 12px center/18px}
+#guide input::placeholder{color:#adbcc8}
+#guide :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#guide #clear{height:42px}
+#guide .guide-tabs{margin-top:9px;flex-wrap:wrap}
+#guide .guide-tabs button{border:0;background:none;border-radius:0;color:#becdd6;font-weight:650;border-bottom:3px solid transparent}
+#guide .guide-tabs button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#guide button:hover,#guide .guide-tabs button:hover{color:white;background:#26343f}
+#guide select{margin-left:auto;max-width:100%}
+#guide #suggest{flex-wrap:wrap;color:#afbec9;margin:14px 0}
+#guide #suggest button{font-size:13px;height:30px;padding:0 10px}
 #guide details{margin:8px 0;border:1px solid var(--line);background:#151e24;overflow-wrap:anywhere;padding:0}
 #guide summary{display:flex;align-items:center;gap:12px;padding:16px;cursor:pointer;list-style:none}
 #guide summary:after{content:'+';margin-left:auto;color:var(--gold);font-size:21px}
@@ -25,5 +31,27 @@
 #guide .field p{margin:5px 0;font-size:15px;color:#d4dce2}
 #guide .field span,#count,#hint{font-size:14px;color:#b5c6ce}
 #more{width:100%}
-@media(max-width:640px){#guide summary{display:grid;grid-template-columns:1fr auto;gap:3px}#guide summary small{width:auto}#guide summary strong{grid-column:1}#guide summary:after{grid-column:2;grid-row:1/3}#guide .filters button{flex:1;padding:7px;font-size:14px}#guide select{width:100%;padding:6px}#guide input{font-size:16px;padding:9px}#guide .steps ol{padding-left:18px}}
-@media(max-height:560px){#guide .tools{position:static}}
+
+#guide summary{padding:12px 16px}
+#guide summary strong{color:#f7f9fb;font-size:17px;font-weight:650}
+#guide summary small{font-size:11px;letter-spacing:1px;color:#c1ced7}
+#guide details[open] summary strong,#guide summary:hover strong,#guide details[open] summary small{color:var(--gold)}
+#guide details{scroll-margin-top:130px}
+#guide .steps{max-width:78ch;line-height:1.7;color:#e3eaf0;padding:8px 22px 18px}
+#guide .steps b{display:block;font-size:15px;background:#101619;border-left:3px solid var(--gold);padding:9px 12px}
+#guide ol{padding-left:24px}
+#guide li::marker{color:var(--gold);font-weight:bold}
+#guide .field p{line-height:1.65;max-width:78ch}
+#guide #results,#guide #lessons{margin-top:0}
+@media(max-width:640px){
+ #guide header{padding:16px;margin:14px 0 4px}
+ #guide summary{display:grid;grid-template-columns:1fr auto;gap:3px}
+ #guide summary small{width:auto}
+ #guide summary strong{grid-column:1;font-size:16px}
+ #guide summary:after{grid-column:2;grid-row:1/3}
+ #guide .guide-tabs button{flex:1;padding:0 2px;font-size:13px}
+ #guide select{width:100%}
+ #guide .steps{padding:4px 14px 10px}
+ #guide details{scroll-margin-top:172px}
+}
+@media(max-height:560px){#guide .guide-controls{position:static}}
