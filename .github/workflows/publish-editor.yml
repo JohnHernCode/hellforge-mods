@@ -1,0 +1,28 @@
+name: Publish F8 Extender 0.26.0
+on:
+  push:
+    branches: [release/editor-0260b]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat part1.bin part2.bin > delta.bin
+          gh release download editor-v0.25.0-sdk20-hf050 -p f8-extender-0.25.0-sdk20-hf050.zip -O old.zip
+          python - <<'PY'
+          import pathlib,json,hashlib,zipfile
+          p=pathlib.Path
+          b=p('old.zip').read_bytes()
+          d=p('delta.bin').read_bytes()
+          a=b''.join(d[i:i+n]+b[j:j+m] for i,n,j,m in json.loads(p('ops.json').read_text()))
+          assert hashlib.sha256(a).hexdigest()=='7ce2f4c4aee38b0a8c4b88c16f2eb04ad604e9d11802d3b5bf38aceda62c8627'
+          f='f8-extender-0.26.0-sdk20-hf050.zip'
+          p(f).write_bytes(a)
+          assert not zipfile.ZipFile(f).testzip()
+          PY
+          gh release create editor-v0.26.0-sdk20-hf050 f8-extender-0.26.0-sdk20-hf050.zip --target main --title "F8 Extender 0.26.0-sdk20-hf050" --notes-file notes.md
